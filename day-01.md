@@ -1,6 +1,16 @@
-# Day 1 - 11 Nov 2026
+# HTML Demo
 
-- Installed VS Code, Node.js, Git
-- Set up Prettier and format on save
-- Learned what the terminal and Git do
-- I am happy with it
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Demo</title>
+  </head>
+  <body>
+    <h1>Hello, HTML!</h1>
+    <p>This is a simple demo page.</p>
+  </body>
+</html>
+```
